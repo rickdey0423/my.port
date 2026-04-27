@@ -1,0 +1,47 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@900&family=Inter:wght@300;400;700&display=swap');
+
+:root {
+    --primary: #00f2ff;
+    --secondary: #ff004c;
+    --surface: rgba(10, 10, 15, 0.9);
+}
+
+body { 
+    background-color: #000; 
+    color: #ffffff; 
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.font-mech { font-family: 'Orbitron', sans-serif; }
+
+/* Transformer Geometric Frame */
+.transformer-frame {
+    position: relative;
+    background: var(--surface);
+    border-left: 4px solid var(--primary);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    clip-path: polygon(0 0, 95% 0, 100% 10%, 100% 100%, 5% 100%, 0 90%);
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.transformer-frame:hover {
+    box-shadow: 0 0 30px rgba(0, 242, 255, 0.2);
+    border-left-width: 8px;
+}
+
+/* Clean Technical Navigation */
+.tech-link {
+    font-family: 'Inter', sans-serif;
+    font-weight: 700;
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #94a3b8;
+    transition: color 0.3s;
+}
+
+.tech-link:hover { color: var(--primary); }
+
+canvas { position: fixed; top: 0; left: 0; z-index: -1; }
